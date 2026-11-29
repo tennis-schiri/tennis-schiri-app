@@ -49,16 +49,44 @@ def main():
     stories = manifest["stories"] + manifest.get("extra_posts", [])
     now = dt.datetime.now(dt.timezone.utc)
     print(f'BUFFER-QUEUE-LAUF UTC: {now.isoformat(timespec="seconds")}')
-    # Read-only migration audit: the disabled Tennis-Schiri channel must not be refilled.
-    if manifest.get("tennis_schiri_metricool_migration") == "audit":
+    # One-off verified handover of Tennis-Schiri to Metricool. Never touch TENNILO.
+    migration = manifest.get("tennis_schiri_metricool_migration")
+    if migration in ("audit", "remove_verified"):
         matches = [(o["id"], c) for o in organizations() for c in channels(o["id"])
                    if str(c.get("service","")).lower() == "instagram"
                    and str(c.get("name") or "").lower().lstrip("@") == "tennis.schiri"]
         if len(matches) != 1:
             raise RuntimeError("Tennis-Schiri Buffer channel not unique; migration audit aborted.")
         org_id, channel = matches[0]
-        current = get_scheduled_posts(org_id, channel["id"])
-        print("TS-MIGRATION-QUEUE " + json.dumps([{"id": p["id"], "date_berlin": parse_buffer_time(p["dueAt"]).astimezone(BERLIN).strftime("%Y-%m-%d %H:%M")} for p in current if p.get("dueAt")], ensure_ascii=False))
+        def snapshot():
+            return [{"id": p["id"], "date_berlin": parse_buffer_time(p["dueAt"]).astimezone(BERLIN).strftime("%Y-%m-%d %H:%M")}
+                    for p in get_scheduled_posts(org_id, channel["id"]) if p.get("dueAt")]
+        current = snapshot()
+        print("TS-MIGRATION-QUEUE " + json.dumps(current, ensure_ascii=False))
+        if migration == "remove_verified":
+            confirmed = manifest["tennis_schiri_verified_metricool_slots"]
+            allowed = {p["id"]: p["date_berlin"] for p in confirmed}
+            disabled = {p["date_berlin"] for p in stories if p["channel"] == "tennis.schiri" and p.get("enabled") is False}
+            if len(allowed) != len(confirmed) or not set(allowed.values()) <= disabled:
+                raise RuntimeError("Invalid Tennis-Schiri migration allowlist")
+            for p in current:
+                if p["id"] not in allowed:
+                    continue
+                if allowed[p["id"]] != p["date_berlin"]:
+                    raise RuntimeError("Buffer slot changed; do not remove")
+                if due_utc(p["date_berlin"]) <= now + dt.timedelta(hours=1):
+                    raise RuntimeError("Buffer slot is too close to publication; manual check needed")
+                if os.environ.get("PREVIEW_ONLY", "true").strip().lower() != "false":
+                    print("TS-MIGRATION-PREVIEW " + p["id"])
+                    continue
+                response = gql("mutation { deletePost(input: {id: " + qstr(p["id"]) + "}) { ... on DeletePostSuccess { id } ... on VoidMutationError { message } } }").get("deletePost") or {}
+                if response.get("id") != p["id"]:
+                    raise RuntimeError("Buffer cancellation not confirmed: " + str(response.get("message", "unknown error")))
+                print("TS-MIGRATION-REMOVED " + p["id"] + " " + p["date_berlin"])
+            remaining = snapshot()
+            print("TS-MIGRATION-REMAINING " + json.dumps(remaining, ensure_ascii=False))
+            if os.environ.get("PREVIEW_ONLY", "true").strip().lower() == "false" and any(p["id"] in allowed for p in remaining):
+                raise RuntimeError("Verified Tennis-Schiri Buffer slots still present")
     eligible = [x for x in stories
                 if x.get("enabled") is True and x.get("source_disabled") is True
                 and due_utc(x["date_berlin"]) >= now + dt.timedelta(minutes=35)]
