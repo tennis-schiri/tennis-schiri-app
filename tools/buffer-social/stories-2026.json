@@ -894,7 +894,7 @@
     }
   ],
   "approved_at": "2026-11-18",
-  "audit": "2026-11-18: Vollständige Freigabe (74 Storys plus 1 November-Karussell); veröffentlichende Nachfüll-Action mit Timestamp-Protokoll erneut geprüft.\n2026-11-29: Rückumstellung @tennis.schiri auf Metricool (Upgrade). Buffer-Nachfüller nur für @tennis.schiri gesperrt; bestehende Buffer-Termine separat abgleichen. @tennilo.app unverändert.\n2026-11-29: 40 Dezember-Storys in Metricool reaktiviert, acht explizit verifizierte Duplikate in Buffer zur Entfernung freigegeben. Heutiger bereits fälliger Slot bleibt unangetastet.",
+  "audit": "2026-11-18: Vollständige Freigabe (74 Storys plus 1 November-Karussell); veröffentlichende Nachfüll-Action mit Timestamp-Protokoll erneut geprüft.\n2026-11-29: Rückumstellung @tennis.schiri auf Metricool (Upgrade). Buffer-Nachfüller nur für @tennis.schiri gesperrt; bestehende Buffer-Termine separat abgleichen. @tennilo.app unverändert.\n2026-11-29: 40 Dezember-Storys in Metricool reaktiviert, acht explizit verifizierte Duplikate in Buffer zur Entfernung freigegeben. Heutiger bereits fälliger Slot bleibt unangetastet.\n2026-11-29: Auch den älteren Buffer-Nachfüller für Tennis-Schiri gesperrt; nachträglich eingereihte Story 07.12. 08:00 ebenfalls nach bestätigter Metricool-Aktivierung zum Entfernen vorgemerkt.",
   "extra_posts": [
     {
       "channel": "tennis.schiri",
@@ -961,6 +961,10 @@
     {
       "id": "6afd82feb74fdaddf6345b0c",
       "date_berlin": "2026-12-01 08:00"
+    },
+    {
+      "id": "6b0beb7a247644ad4c42f1bf",
+      "date_berlin": "2026-12-07 08:00"
     }
   ]
 }
