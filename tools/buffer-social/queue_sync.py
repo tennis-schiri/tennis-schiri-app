@@ -49,6 +49,16 @@ def main():
     stories = manifest["stories"] + manifest.get("extra_posts", [])
     now = dt.datetime.now(dt.timezone.utc)
     print(f'BUFFER-QUEUE-LAUF UTC: {now.isoformat(timespec="seconds")}')
+    # Read-only migration audit: the disabled Tennis-Schiri channel must not be refilled.
+    if manifest.get("tennis_schiri_metricool_migration") == "audit":
+        matches = [(o["id"], c) for o in organizations() for c in channels(o["id"])
+                   if str(c.get("service","")).lower() == "instagram"
+                   and str(c.get("name") or "").lower().lstrip("@") == "tennis.schiri"]
+        if len(matches) != 1:
+            raise RuntimeError("Tennis-Schiri Buffer channel not unique; migration audit aborted.")
+        org_id, channel = matches[0]
+        current = get_scheduled_posts(org_id, channel["id"])
+        print("TS-MIGRATION-QUEUE " + json.dumps([{"id": p["id"], "date_berlin": parse_buffer_time(p["dueAt"]).astimezone(BERLIN).strftime("%Y-%m-%d %H:%M")} for p in current if p.get("dueAt")], ensure_ascii=False))
     eligible = [x for x in stories
                 if x.get("enabled") is True and x.get("source_disabled") is True
                 and due_utc(x["date_berlin"]) >= now + dt.timedelta(minutes=35)]
