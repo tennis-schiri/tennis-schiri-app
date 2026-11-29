@@ -894,7 +894,7 @@
     }
   ],
   "approved_at": "2026-11-18",
-  "audit": "2026-11-18: Vollständige Freigabe (74 Storys plus 1 November-Karussell); veröffentlichende Nachfüll-Action mit Timestamp-Protokoll erneut geprüft.\n2026-11-29: Rückumstellung @tennis.schiri auf Metricool (Upgrade). Buffer-Nachfüller nur für @tennis.schiri gesperrt; bestehende Buffer-Termine separat abgleichen. @tennilo.app unverändert.",
+  "audit": "2026-11-18: Vollständige Freigabe (74 Storys plus 1 November-Karussell); veröffentlichende Nachfüll-Action mit Timestamp-Protokoll erneut geprüft.\n2026-11-29: Rückumstellung @tennis.schiri auf Metricool (Upgrade). Buffer-Nachfüller nur für @tennis.schiri gesperrt; bestehende Buffer-Termine separat abgleichen. @tennilo.app unverändert.\n2026-11-29: 40 Dezember-Storys in Metricool reaktiviert, acht explizit verifizierte Duplikate in Buffer zur Entfernung freigegeben. Heutiger bereits fälliger Slot bleibt unangetastet.",
   "extra_posts": [
     {
       "channel": "tennis.schiri",
@@ -928,5 +928,39 @@
     }
   ],
   "november_exception": "Regelcheck 04 am 29.11.2026: vier Folien als Buffer-Karussell, um Metricool-Limit einzuhalten. Alle Dezember-Feed-Posts unverändert.",
-  "tennis_schiri_metricool_migration": "audit"
+  "tennis_schiri_metricool_migration": "remove_verified",
+  "tennis_schiri_verified_metricool_slots": [
+    {
+      "id": "6b094d57062ed764a8006670",
+      "date_berlin": "2026-12-06 08:00"
+    },
+    {
+      "id": "6b094d57049983dcfba7520a",
+      "date_berlin": "2026-12-06 10:15"
+    },
+    {
+      "id": "6b06ab8185ddf25108eb56e7",
+      "date_berlin": "2026-12-04 08:00"
+    },
+    {
+      "id": "6b06ab816212ba833caeb7fd",
+      "date_berlin": "2026-12-05 08:00"
+    },
+    {
+      "id": "6afd8300172d936229f00ed5",
+      "date_berlin": "2026-12-03 08:00"
+    },
+    {
+      "id": "6afd82ff80767a5d60cdcf42",
+      "date_berlin": "2026-12-02 08:00"
+    },
+    {
+      "id": "6afd82ff172d936229f00e96",
+      "date_berlin": "2026-12-01 10:15"
+    },
+    {
+      "id": "6afd82feb74fdaddf6345b0c",
+      "date_berlin": "2026-12-01 08:00"
+    }
+  ]
 }
