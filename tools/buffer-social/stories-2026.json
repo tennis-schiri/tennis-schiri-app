@@ -927,5 +927,6 @@
       "reason": "Einmalige November-Ausnahme zur Einhaltung des Metricool-Free-Limits; vier Folien bleiben erhalten."
     }
   ],
-  "november_exception": "Regelcheck 04 am 29.11.2026: vier Folien als Buffer-Karussell, um Metricool-Limit einzuhalten. Alle Dezember-Feed-Posts unverändert."
+  "november_exception": "Regelcheck 04 am 29.11.2026: vier Folien als Buffer-Karussell, um Metricool-Limit einzuhalten. Alle Dezember-Feed-Posts unverändert.",
+  "tennis_schiri_metricool_migration": "audit"
 }
