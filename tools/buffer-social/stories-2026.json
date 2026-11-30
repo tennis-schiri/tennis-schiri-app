@@ -894,7 +894,7 @@
     }
   ],
   "approved_at": "2026-11-18",
-  "audit": "2026-11-18: Vollständige Freigabe (74 Storys plus 1 November-Karussell); veröffentlichende Nachfüll-Action mit Timestamp-Protokoll erneut geprüft.\n2026-11-29: Rückumstellung @tennis.schiri auf Metricool (Upgrade). Buffer-Nachfüller nur für @tennis.schiri gesperrt; bestehende Buffer-Termine separat abgleichen. @tennilo.app unverändert.\n2026-11-29: 40 Dezember-Storys in Metricool reaktiviert, acht explizit verifizierte Duplikate in Buffer zur Entfernung freigegeben. Heutiger bereits fälliger Slot bleibt unangetastet.\n2026-11-29: Auch den älteren Buffer-Nachfüller für Tennis-Schiri gesperrt; nachträglich eingereihte Story 07.12. 08:00 ebenfalls nach bestätigter Metricool-Aktivierung zum Entfernen vorgemerkt.\n2026-11-30: TENNILO transfer complete; 29 future story slots matched to Metricool by date, UUID and media. Both Buffer refills disabled; audit queued posts before cancellation.",
+  "audit": "2026-11-18: Vollständige Freigabe (74 Storys plus 1 November-Karussell); veröffentlichende Nachfüll-Action mit Timestamp-Protokoll erneut geprüft.\n2026-11-29: Rückumstellung @tennis.schiri auf Metricool (Upgrade). Buffer-Nachfüller nur für @tennis.schiri gesperrt; bestehende Buffer-Termine separat abgleichen. @tennilo.app unverändert.\n2026-11-29: 40 Dezember-Storys in Metricool reaktiviert, acht explizit verifizierte Duplikate in Buffer zur Entfernung freigegeben. Heutiger bereits fälliger Slot bleibt unangetastet.\n2026-11-29: Auch den älteren Buffer-Nachfüller für Tennis-Schiri gesperrt; nachträglich eingereihte Story 07.12. 08:00 ebenfalls nach bestätigter Metricool-Aktivierung zum Entfernen vorgemerkt.\n2026-11-30: TENNILO transfer complete; 29 future story slots matched to Metricool by date, UUID and media. Both Buffer refills disabled; audit queued posts before cancellation.\n2026-11-30: All 47 TENNILO December/January posts active in Metricool; all 29 former Buffer stories verified by original UUID, timestamp, media, autoPublish and draft status. Ten exact queued Buffer duplicates approved for removal.",
   "extra_posts": [
     {
       "channel": "tennis.schiri",
@@ -967,5 +967,47 @@
       "date_berlin": "2026-12-07 08:00"
     }
   ],
-  "tennilo_metricool_migration": "audit"
+  "tennilo_metricool_migration": "remove_verified",
+  "tennilo_verified_metricool_slots": [
+    {
+      "id": "6afd82fdedbabcb410eabd68",
+      "date_berlin": "2026-12-09 18:00"
+    },
+    {
+      "id": "6afd82fde6ccf7cfbbbf5fd1",
+      "date_berlin": "2026-12-08 18:00"
+    },
+    {
+      "id": "6afd82fcedbabcb410eabced",
+      "date_berlin": "2026-12-07 18:00"
+    },
+    {
+      "id": "6afd82fcb74fdaddf6345a89",
+      "date_berlin": "2026-12-06 18:00"
+    },
+    {
+      "id": "6afd82fb80767a5d60cdce3e",
+      "date_berlin": "2026-12-05 18:00"
+    },
+    {
+      "id": "6afd82fa172d936229f00ca6",
+      "date_berlin": "2026-12-05 10:15"
+    },
+    {
+      "id": "6afd82fa172d936229f00c63",
+      "date_berlin": "2026-12-04 18:00"
+    },
+    {
+      "id": "6afd82f9edbabcb410eabc0e",
+      "date_berlin": "2026-12-03 18:00"
+    },
+    {
+      "id": "6afd82f980767a5d60cdcdab",
+      "date_berlin": "2026-12-02 18:00"
+    },
+    {
+      "id": "6afd82f8172d936229f00bf2",
+      "date_berlin": "2026-12-01 18:00"
+    }
+  ]
 }
