@@ -152,8 +152,8 @@ def main():
     error_count=0
     created_count=0
     for handle in ("tennis.schiri","tennilo.app"):
-        if handle == "tennis.schiri":
-            print("Tennis-Schiri uses Metricool; legacy Buffer refill disabled.")
+        if handle in {"tennis.schiri", "tennilo.app"}:
+            print(f"{handle} uses Metricool; legacy Buffer refill disabled.")
             continue
         channel=select_channel([c for _,c in linked],handle)
         org_id=next(org["id"] for org,ch in linked if ch["id"]==channel["id"])
