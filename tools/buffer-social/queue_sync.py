@@ -87,6 +87,44 @@ def main():
             print("TS-MIGRATION-REMAINING " + json.dumps(remaining, ensure_ascii=False))
             if os.environ.get("PREVIEW_ONLY", "true").strip().lower() == "false" and any(p["id"] in allowed for p in remaining):
                 raise RuntimeError("Verified Tennis-Schiri Buffer slots still present")
+    # TENNILO handover: audit first, then remove only exact confirmed duplicate slots.
+    migration_t = manifest.get("tennilo_metricool_migration")
+    if migration_t in ("audit", "remove_verified"):
+        matches_t = [(o["id"], c) for o in organizations() for c in channels(o["id"])
+                     if str(c.get("service","")).lower() == "instagram"
+                     and str(c.get("name") or "").lower().lstrip("@") == "tennilo.app"]
+        if len(matches_t) != 1:
+            raise RuntimeError("TENNILO Buffer channel not unique")
+        org_t, ch_t = matches_t[0]
+        def snapshot_t():
+            return [{"id": p["id"], "date_berlin": parse_buffer_time(p["dueAt"]).astimezone(BERLIN).strftime("%Y-%m-%d %H:%M")}
+                    for p in get_scheduled_posts(org_t, ch_t["id"]) if p.get("dueAt")]
+        current_t = snapshot_t()
+        print("TENNILO-MIGRATION-QUEUE " + json.dumps(current_t, ensure_ascii=False))
+        if migration_t == "remove_verified":
+            confirmed_t = manifest["tennilo_verified_metricool_slots"]
+            allowed_t = {p["id"]: p["date_berlin"] for p in confirmed_t}
+            disabled_t = {p["date_berlin"] for p in stories if p["channel"] == "tennilo.app" and p.get("enabled") is False}
+            if len(allowed_t) != len(confirmed_t) or not set(allowed_t.values()) <= disabled_t:
+                raise RuntimeError("Invalid TENNILO migration allowlist")
+            for p in current_t:
+                if p["id"] not in allowed_t:
+                    continue
+                if allowed_t[p["id"]] != p["date_berlin"]:
+                    raise RuntimeError("TENNILO Buffer slot changed; do not remove")
+                if due_utc(p["date_berlin"]) <= now + dt.timedelta(hours=1):
+                    raise RuntimeError("TENNILO Buffer slot too close to publication")
+                if os.environ.get("PREVIEW_ONLY", "true").strip().lower() != "false":
+                    print("TENNILO-MIGRATION-PREVIEW " + p["id"])
+                    continue
+                response = gql("mutation { deletePost(input: {id: " + qstr(p["id"]) + "}) { ... on DeletePostSuccess { id } ... on VoidMutationError { message } } }").get("deletePost") or {}
+                if response.get("id") != p["id"]:
+                    raise RuntimeError("TENNILO Buffer cancellation not confirmed: " + str(response.get("message", "unknown error")))
+                print("TENNILO-MIGRATION-REMOVED " + p["id"] + " " + p["date_berlin"])
+            remaining_t = snapshot_t()
+            print("TENNILO-MIGRATION-REMAINING " + json.dumps(remaining_t, ensure_ascii=False))
+            if os.environ.get("PREVIEW_ONLY", "true").strip().lower() == "false" and any(p["id"] in allowed_t for p in remaining_t):
+                raise RuntimeError("Verified TENNILO Buffer slots still present")
     eligible = [x for x in stories
                 if x.get("enabled") is True and x.get("source_disabled") is True
                 and due_utc(x["date_berlin"]) >= now + dt.timedelta(minutes=35)]
