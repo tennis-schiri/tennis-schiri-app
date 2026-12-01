@@ -152,8 +152,11 @@ def main():
     error_count=0
     created_count=0
     for handle in ("tennis.schiri","tennilo.app"):
-        if handle in {"tennis.schiri", "tennilo.app"}:
-            print(f"{handle} uses Metricool; legacy Buffer refill disabled.")
+        # Routing policy effective 2026-12-01: Tennis-Schiri stories are Buffer-only.
+        # Tennilo is on temporary hold until its Metricool status can be read again;
+        # never create possible cross-platform duplicates blindly.
+        if handle == "tennilo.app":
+            print("TENNILO HOLD: Metricool access is currently unverified; no Buffer booking to avoid duplicates.")
             continue
         channel=select_channel([c for _,c in linked],handle)
         org_id=next(org["id"] for org,ch in linked if ch["id"]==channel["id"])
