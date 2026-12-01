@@ -1,0 +1,1434 @@
+{
+  "captured_by": "ChatGPT",
+  "captured_on": "2026-12-01",
+  "purpose": "Protect original TENNILO Metricool Story records before draft-only correction",
+  "brandId": "7904298",
+  "posts": [
+    {
+      "id": 445281266,
+      "publicationDate": {
+        "dateTime": "2026-12-06T12:30:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-28T10:35:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-1518798730587379150.jpg"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "-1617877932459474623",
+      "creatorUserMail": "insta@tennilo.de",
+      "creatorUserId": 6194216,
+      "brandTags": []
+    },
+    {
+      "id": 445281390,
+      "publicationDate": {
+        "dateTime": "2026-12-13T12:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-28T10:35:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-8468564068799656219.jpg"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "-515839528094380443",
+      "creatorUserMail": "insta@tennilo.de",
+      "creatorUserId": 6194216,
+      "brandTags": []
+    },
+    {
+      "id": 448306835,
+      "publicationDate": {
+        "dateTime": "2026-12-01T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:22:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-3487477520546149255.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "78155870366093294",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448306884,
+      "publicationDate": {
+        "dateTime": "2026-12-02T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:22:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-14705064739454619104.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "-4175495470232601",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448306916,
+      "publicationDate": {
+        "dateTime": "2026-12-03T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:22:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-16480336316017455119.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "3542627801892799177",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448306946,
+      "publicationDate": {
+        "dateTime": "2026-12-04T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:22:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-382699157849339180.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "-3704309886598231812",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448306988,
+      "publicationDate": {
+        "dateTime": "2026-12-05T10:15:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:22:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-12165229188583381830.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "-119741765720456140",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448307023,
+      "publicationDate": {
+        "dateTime": "2026-12-05T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:22:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-6748431846194414215.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "3354656318799301102",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448307067,
+      "publicationDate": {
+        "dateTime": "2026-12-06T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:22:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-2565630578386468787.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "7517891216385525875",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448307111,
+      "publicationDate": {
+        "dateTime": "2026-12-07T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:22:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-13159013647000807644.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "2528884965864720847",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448307168,
+      "publicationDate": {
+        "dateTime": "2026-12-08T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:22:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-1237406269436403442.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "-6515342318019131221",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448307207,
+      "publicationDate": {
+        "dateTime": "2026-12-09T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:22:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-13911089282008862949.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "-51453783223742671",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448307249,
+      "publicationDate": {
+        "dateTime": "2026-12-10T10:15:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:23:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-11010000379140275166.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        "Tennis-Communityfrage: Zähl-Apps im Tennis – neuer Beitrag im Profil."
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "-4144868899297671934",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448307282,
+      "publicationDate": {
+        "dateTime": "2026-12-10T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:23:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-2913444348106085279.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "-7426885581661517155",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448307336,
+      "publicationDate": {
+        "dateTime": "2026-12-11T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:23:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-11671589500871034712.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "6980817162514157444",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448307378,
+      "publicationDate": {
+        "dateTime": "2026-12-12T10:15:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:23:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-15446757074417892752.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "5407112711902742804",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448307569,
+      "publicationDate": {
+        "dateTime": "2026-12-12T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:23:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-17919917335378686017.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "-2216263561224108374",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448307621,
+      "publicationDate": {
+        "dateTime": "2026-12-13T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:23:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-17213575661748050247.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "3142553004077958403",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448307668,
+      "publicationDate": {
+        "dateTime": "2026-12-14T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:23:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-12790470505913951867.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "-2918019042078079358",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448307871,
+      "publicationDate": {
+        "dateTime": "2026-12-15T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:23:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-15565049730480353208.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "7812641556107775112",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448307928,
+      "publicationDate": {
+        "dateTime": "2026-12-16T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:23:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-16507138751564735153.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "4725012671901944085",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448307972,
+      "publicationDate": {
+        "dateTime": "2026-12-17T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:23:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-1174104248787207453.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "-3206505391941073801",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448308005,
+      "publicationDate": {
+        "dateTime": "2026-12-18T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:23:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-8586087240075618681.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "6028141074521213575",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448308028,
+      "publicationDate": {
+        "dateTime": "2026-12-19T10:15:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:23:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-1118880191126657529.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        "TENNILO Score – Coming Spring 2027. Neue Apple-Watch-App für die Spielstand-Erfassung."
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "-6764689670475266773",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448308062,
+      "publicationDate": {
+        "dateTime": "2026-12-19T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:23:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-3726483596915458794.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "7836401258737389119",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448308100,
+      "publicationDate": {
+        "dateTime": "2026-12-20T10:15:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:23:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-6896736698601775741.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        "TENNILO Score Betatest beim Winter-LK-Cup in Bad Saarow: Voraussetzung Apple Watch; fertige App für Betatester kostenlos."
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "8543866977167756852",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448308146,
+      "publicationDate": {
+        "dateTime": "2026-12-20T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:23:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-13647797920239074843.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "-1871263692101171899",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448308180,
+      "publicationDate": {
+        "dateTime": "2026-12-21T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:23:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-3310323856151360344.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "-1046225065392061600",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448308210,
+      "publicationDate": {
+        "dateTime": "2026-12-22T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:23:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-7655600910390319267.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "-1408212961888549963",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448308240,
+      "publicationDate": {
+        "dateTime": "2026-12-23T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:23:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-12935695359177998926.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "6397601567553243863",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    },
+    {
+      "id": 448308278,
+      "publicationDate": {
+        "dateTime": "2026-12-24T18:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "creationDate": {
+        "dateTime": "2026-11-30T20:23:00",
+        "timezone": "Europe/Berlin"
+      },
+      "text": "",
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "instagram",
+          "status": "PENDING",
+          "detailedStatus": "Pending"
+        }
+      ],
+      "media": [
+        "https://static.metricool.com/planner/202611/7904298-file-1990647323368087338.png"
+      ],
+      "autoPublish": true,
+      "saveExternalMediaFiles": false,
+      "mediaAltText": [
+        null
+      ],
+      "shortener": false,
+      "draft": false,
+      "imageVariants": false,
+      "twitterData": {
+        "type": "POST"
+      },
+      "instagramData": {
+        "autoPublish": true,
+        "type": "STORY",
+        "showReelOnFeed": true,
+        "isAiGenerated": true,
+        "isPaidPartnership": false
+      },
+      "hasNotReadNotes": false,
+      "uuid": "2545902465411599386",
+      "creatorUserMail": "mw@tennis-schiri.de",
+      "creatorUserId": 6067723,
+      "brandTags": []
+    }
+  ]
+}
