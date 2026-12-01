@@ -152,12 +152,11 @@ def main():
     error_count=0
     created_count=0
     for handle in ("tennis.schiri","tennilo.app"):
-        # Routing policy effective 2026-12-01: Tennis-Schiri stories are Buffer-only.
-        # Tennilo is on temporary hold until its Metricool status can be read again;
-        # never create possible cross-platform duplicates blindly.
-        if handle == "tennilo.app":
-            print("TENNILO HOLD: Metricool access is currently unverified; no Buffer booking to avoid duplicates.")
-            continue
+        # Routing effective 2026-12-01, verified after Metricool read-back:
+        # Stories: Buffer only for both brands; Metricool story entries are drafts.
+        # Feed: Metricool only (November feed exceptions already in the past).
+        # The same public Metricool account was used to verify both brands.
+        print(f"@{handle}: Buffer owns Story publication; Metricool original is draft-only.")
         channel=select_channel([c for _,c in linked],handle)
         org_id=next(org["id"] for org,ch in linked if ch["id"]==channel["id"])
         queued=buffer_scheduled(org_id,channel["id"])
