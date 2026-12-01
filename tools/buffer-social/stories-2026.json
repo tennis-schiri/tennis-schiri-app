@@ -931,83 +931,88 @@
   "tennis_schiri_metricool_migration": "remove_verified",
   "tennis_schiri_verified_metricool_slots": [
     {
-      "id": "6b094d57062ed764a8006670",
-      "date_berlin": "2026-12-06 08:00"
-    },
-    {
-      "id": "6b094d57049983dcfba7520a",
-      "date_berlin": "2026-12-06 10:15"
-    },
-    {
-      "id": "6b06ab8185ddf25108eb56e7",
-      "date_berlin": "2026-12-04 08:00"
-    },
-    {
-      "id": "6b06ab816212ba833caeb7fd",
-      "date_berlin": "2026-12-05 08:00"
-    },
-    {
-      "id": "6afd8300172d936229f00ed5",
-      "date_berlin": "2026-12-03 08:00"
-    },
-    {
-      "id": "6afd82ff80767a5d60cdcf42",
-      "date_berlin": "2026-12-02 08:00"
-    },
-    {
-      "id": "6afd82ff172d936229f00e96",
+      "id": "6b0e747a0da1630b29d2aa77",
       "date_berlin": "2026-12-01 10:15"
     },
     {
-      "id": "6afd82feb74fdaddf6345b0c",
-      "date_berlin": "2026-12-01 08:00"
+      "id": "6b0e747a0da1630b29d2aaa4",
+      "date_berlin": "2026-12-02 08:00"
     },
     {
-      "id": "6b0beb7a247644ad4c42f1bf",
+      "id": "6b0e747b48bc0a8b6eed5a14",
+      "date_berlin": "2026-12-03 08:00"
+    },
+    {
+      "id": "6b0e747cd9c179bf356226e8",
+      "date_berlin": "2026-12-04 08:00"
+    },
+    {
+      "id": "6b0e747dea667602cb98def1",
+      "date_berlin": "2026-12-05 08:00"
+    },
+    {
+      "id": "6b0e747dd9c179bf35622772",
+      "date_berlin": "2026-12-06 08:00"
+    },
+    {
+      "id": "6b0e747e48bc0a8b6eed5ac1",
+      "date_berlin": "2026-12-06 10:15"
+    },
+    {
+      "id": "6b0e747f10c83b182a9fbdb5",
       "date_berlin": "2026-12-07 08:00"
+    },
+    {
+      "id": "6b0e747f48bc0a8b6eed5b4c",
+      "date_berlin": "2026-12-08 08:00"
+    },
+    {
+      "id": "6b0e7480ea667602cb98df90",
+      "date_berlin": "2026-12-08 10:15"
     }
   ],
   "tennilo_metricool_migration": "remove_verified",
   "tennilo_verified_metricool_slots": [
     {
-      "id": "6afd82fdedbabcb410eabd68",
-      "date_berlin": "2026-12-09 18:00"
+      "id": "6b0e753110c83b182aa00dc2",
+      "date_berlin": "2026-12-01 18:00"
     },
     {
-      "id": "6afd82fde6ccf7cfbbbf5fd1",
-      "date_berlin": "2026-12-08 18:00"
-    },
-    {
-      "id": "6afd82fcedbabcb410eabced",
-      "date_berlin": "2026-12-07 18:00"
-    },
-    {
-      "id": "6afd82fcb74fdaddf6345a89",
-      "date_berlin": "2026-12-06 18:00"
-    },
-    {
-      "id": "6afd82fb80767a5d60cdce3e",
-      "date_berlin": "2026-12-05 18:00"
-    },
-    {
-      "id": "6afd82fa172d936229f00ca6",
-      "date_berlin": "2026-12-05 10:15"
-    },
-    {
-      "id": "6afd82fa172d936229f00c63",
-      "date_berlin": "2026-12-04 18:00"
-    },
-    {
-      "id": "6afd82f9edbabcb410eabc0e",
-      "date_berlin": "2026-12-03 18:00"
-    },
-    {
-      "id": "6afd82f980767a5d60cdcdab",
+      "id": "6b0e75320da1630b29d2f844",
       "date_berlin": "2026-12-02 18:00"
     },
     {
-      "id": "6afd82f8172d936229f00bf2",
-      "date_berlin": "2026-12-01 18:00"
+      "id": "6b0e7532cf30ce2bf04e66bd",
+      "date_berlin": "2026-12-03 18:00"
+    },
+    {
+      "id": "6b0e7533d9c179bf356291b4",
+      "date_berlin": "2026-12-04 18:00"
+    },
+    {
+      "id": "6b0e753448bc0a8b6eeda9fb",
+      "date_berlin": "2026-12-05 10:15"
+    },
+    {
+      "id": "6b0e7535ea667602cb992fc6",
+      "date_berlin": "2026-12-05 18:00"
+    },
+    {
+      "id": "6b0e7536d9c179bf3562929e",
+      "date_berlin": "2026-12-06 18:00"
+    },
+    {
+      "id": "6b0e753748bc0a8b6eedabd0",
+      "date_berlin": "2026-12-07 18:00"
+    },
+    {
+      "id": "6b0e7537ea667602cb9932e1",
+      "date_berlin": "2026-12-08 18:00"
+    },
+    {
+      "id": "6b0e7538d9c179bf356293ef",
+      "date_berlin": "2026-12-09 18:00"
     }
-  ]
+  ],
+  "rollback_notice": "2026-12-01: rollback only exact 20 unplanned Buffer scheduled posts created in runs 46597089950 and 46597502204; current Metricool provider is the authorized source."
 }
