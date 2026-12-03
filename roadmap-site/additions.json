@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-27",
+  "updated": "2026-12-03",
   "source": "https://docs.google.com/document/d/1y8yR9EewOl5O17LAgrXKxYHABYe46IfQ-Zt1qRNvbY0/edit",
   "items": [
     {
@@ -1933,6 +1933,31 @@
           "url": "https://github.com/tennis-schiri/tennilo-clubdisplay"
         }
       ]
+    },
+    {
+      "id": "score-match-fitness-tracking",
+      "title": "Score: Match & Fitness Tracking (HealthKit)",
+      "description": "Optionales späteres Funktionsupdate: Tennismatch mit einer nativen watchOS-Trainingssession verbinden und Fitnessdaten im iPhone-Matcharchiv auswerten.",
+      "category": "TENNILO Score",
+      "status": "idea",
+      "priority": "medium",
+      "milestone": "Späteres Funktionsupdate nach stabiler Apple-Beta",
+      "nextStep": "Nach Abschluss der Kernfunktionen HealthKit-Berechtigungen, Trainingssession-Lebenszyklus, Rückkehr zur App beim Armheben und Akkulaufzeit auf der Watch prüfen.",
+      "benefit": "Spielstand während des Matches schnell wieder sichtbar; persönliche Belastungsdaten ergänzen die Matchstatistik.",
+      "scope": "Optionales Tennistraining mit Herzfrequenz (Verlauf, Durchschnitt, Maximum), aktiven Kalorien, Trainingsdauer und Herzfrequenzzonen soweit verfügbar; Zuordnung zum Match im iPhone-Archiv; optionales Speichern in Apple Health/Fitness. Keine zusätzlichen Fitnessanzeigen auf der Watch-Live-Match-Ansicht und keine Voraussetzung für die normale Matchsteuerung. Keine unbelegten Schlag- oder Streckenmessungen.",
+      "currentState": "Am 03.12.2026 als spätere Erweiterung vereinbart; nicht implementiert. Die aktuelle Priorität bleibt Matchanlage auf dem iPhone und zuverlässige Steuerung auf der Watch.",
+      "openPoints": "HealthKit-Freigabe, Datenschutz, Hintergrundverhalten, Akku, Umgang mit verweigerten Berechtigungen sowie Start, Pause, Ende und Wiederaufnahme der Trainingssession; doppelte Trainingseinträge vermeiden.",
+      "doneWhen": "Ein optionales Tennistraining läuft mit dem Match, der Spielstand bleibt beim Armheben erreichbar, verfügbare freigegebene Trainingswerte erscheinen korrekt im iPhone-Archiv und normale Matches funktionieren auch ohne HealthKit.",
+      "updatedAt": "2026-12-03T08:00:00+01:00",
+      "origin": "official",
+      "comments": [],
+      "references": [
+        {
+          "title": "TENNILO Score – Quellcode und Entwicklungsstand",
+          "url": "https://github.com/tennis-schiri/tennilo-score"
+        }
+      ],
+      "workstream": "native"
     }
   ],
   "retiredIds": [
