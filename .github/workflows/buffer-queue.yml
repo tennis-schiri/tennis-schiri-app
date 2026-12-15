@@ -11,12 +11,6 @@ on:
         options:
           - preview
           - live
-  push:
-    paths:
-      - 'tools/buffer-social/stories-2026.json'
-  schedule:
-    # Jeden Tag viermal; nie Cron als Garant für minutengenaue Ausführung verstehen.
-    - cron: "18 1,7,13,19 * * *"
 permissions:
   contents: write
 
@@ -46,9 +40,6 @@ jobs:
           PREVIEW_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.modus != 'live' }}
         shell: bash
         run: |
-          if [[ "${{ github.event_name }}" == "schedule" ]]; then
-            export PREVIEW_ONLY=false
-          fi
           set -o pipefail
           python tools/buffer-social/queue_sync.py | tee "$RUNNER_TEMP/buffer-queue-log.txt"
 
