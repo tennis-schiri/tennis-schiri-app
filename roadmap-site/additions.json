@@ -1399,24 +1399,32 @@
       "title": "Punktlandung! · iPhone-/Android-App",
       "description": "Native iPhone-/Android-App mit Zeitmessung, Bestzeiten und möglichen Duellen.",
       "category": "Weitere Apps",
-      "status": "planned",
+      "status": "progress",
       "workstream": "punktlandung",
       "priority": "medium",
       "scope": "Native iPhone-/Android-App mit Zeitmessung, Bestzeiten und möglichen Duellen. Offline-first, ohne Pflichtkonto und ohne Backend. Großzügige Touch-Ziele und DE/EN.",
-      "currentState": "Browser-Prototyp im GitHub-Code, noch kein nativer Build.",
-      "nextStep": "Flutter-Startversion und Zeitmess-Tests planen.",
-      "milestone": "Native App · nach Browser-Test",
+      "currentState": "Native Flutter-App 1.0 im JUXILO-Repository unter apps/punktlandung: iOS-Projekt, DE/EN, alle bestätigten Spielmodi, lokale Bestwerte und Entwicklungs-Testbanner. Codeanalyse, Unit-/Widget-Tests und unsignierter iOS-Gerätebuild am 21.12.2026 erfolgreich; kein TestFlight-Upload.",
+      "nextStep": "Apple Bundle-ID und App Store Connect registrieren, signierten Build/TestFlight einrichten und auf echten Geräten testen. Android später.",
+      "milestone": "iOS · erster unsignierter Build erfolgreich",
       "benefit": "Native iPhone-/Android-App mit Zeitmessung, Bestzeiten und möglichen Duellen.",
-      "openPoints": "Flutter-Startversion und Zeitmess-Tests planen.",
+      "openPoints": "Apple-Registrierung, Signierung, TestFlight, Gerätetests, hochauflösendes Original-Icon, Store-Metadaten/Screenshots, Datenschutz, Produktionswerbung und Werbefrei-Kauf; Android folgt.",
       "doneWhen": "Funktion auf echten Zielgeräten geprüft und die für diesen Meilenstein vereinbarten Tests abgeschlossen.",
       "references": [
         {
           "title": "Mini-App-Ideen – Projektliste",
           "url": "https://docs.google.com/document/d/1NY3IQP2YhwsWlteDGy4c7LjiNTNsY8Tjkx4TNWb6H1E/edit"
+        },
+        {
+          "title": "Native Punktlandung-App",
+          "url": "https://github.com/tennis-schiri/wer-muss-app/tree/main/apps/punktlandung"
+        },
+        {
+          "title": "iOS Build – erfolgreich",
+          "url": "https://github.com/tennis-schiri/wer-muss-app/actions/runs/50758393537"
         }
       ],
       "origin": "official",
-      "updatedAt": "2026-11-18T13:55:00+01:00",
+      "updatedAt": "2026-12-21T09:19:00+01:00",
       "comments": []
     },
     {
