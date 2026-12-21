@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-21T11:19:38.407Z",
   "source": "https://docs.google.com/document/d/1y8yR9EewOl5O17LAgrXKxYHABYe46IfQ-Zt1qRNvbY0/edit",
   "items": [
     {
@@ -1403,11 +1403,11 @@
       "workstream": "punktlandung",
       "priority": "medium",
       "scope": "Native iPhone-/Android-App mit Zeitmessung, Bestzeiten und möglichen Duellen. Offline-first, ohne Pflichtkonto und ohne Backend. Großzügige Touch-Ziele und DE/EN.",
-      "currentState": "Native Flutter-App 1.0 im JUXILO-Repository unter apps/punktlandung: iOS-Projekt, DE/EN, alle bestätigten Spielmodi, lokale Bestwerte und Entwicklungs-Testbanner. Codeanalyse, Unit-/Widget-Tests und unsignierter iOS-Gerätebuild am 21.12.2026 erfolgreich; kein TestFlight-Upload. Apple Bundle-ID de.juxilo.punktlandung registriert, App Store Connect iOS 1.0 (Apple ID 6850179278), DE/EN Store-Texte und Kategorie Games/Casual gespeichert.",
-      "nextStep": "Signierten Build/Xcode Cloud und TestFlight einrichten und auf echten Geräten testen. Android später.",
-      "milestone": "iOS · Build erfolgreich, App bei Apple angelegt",
+      "currentState": "Native Flutter-App 1.0 im JUXILO-Repository unter apps/punktlandung: iOS-Projekt, DE/EN, alle bestätigten Spielmodi, lokale Bestwerte und Entwicklungs-Testbanner. Codeanalyse, Unit-/Widget-Tests und unsignierter iOS-Gerätebuild am 21.12.2026 erfolgreich; kein TestFlight-Upload. Apple Bundle-ID de.juxilo.punktlandung registriert, App Store Connect iOS 1.0 (Apple ID 6850179278), DE/EN Store-Texte und Kategorie Games/Casual gespeichert. Interne TestFlight-Gruppe mit einem Tester, Testinfos und automatischer Verteilung regulärer Xcode-Builds eingerichtet (0 Builds). Separater manueller GitHub-Workflow für Signierung und Upload vorbereitet; Apple-API-Zugang noch nicht hinterlegt, kein signierter Lauf.",
+      "nextStep": "Entweder Xcode Cloud einmalig auf einem Mac initialisieren oder gesonderten Apple-API-Zugang für den vorbereiteten GitHub-Workflow freigeben. Signierten Upload ausführen und auf echten Geräten testen. Android später.",
+      "milestone": "iOS · TestFlight-Gruppe eingerichtet, Signierung vorbereitet",
       "benefit": "Native iPhone-/Android-App mit Zeitmessung, Bestzeiten und möglichen Duellen.",
-      "openPoints": "Signierung, TestFlight, Gerätetests, hochauflösendes Original-Icon, Screenshots, Review-Kontakt, Datenschutz, Altersfreigabe, Produktionswerbung und Werbefrei-Kauf; Android folgt.",
+      "openPoints": "Signierten Build/Upload verifizieren, Gerätetests, hochauflösendes Original-Icon, Screenshots, Review-Kontakt, Datenschutz, Altersfreigabe, Produktionswerbung und Werbefrei-Kauf; Android folgt.",
       "doneWhen": "Funktion auf echten Zielgeräten geprüft und die für diesen Meilenstein vereinbarten Tests abgeschlossen.",
       "references": [
         {
@@ -1425,10 +1425,18 @@
         {
           "title": "App Store Connect – Punktlandung!",
           "url": "https://appstoreconnect.apple.com/apps/6850179278/distribution"
+        },
+        {
+          "title": "TestFlight – interner Betatest",
+          "url": "https://appstoreconnect.apple.com/apps/6850179278/testflight/groups/051157e2-98d4-4a8f-af9f-51c778f52803"
+        },
+        {
+          "title": "GitHub – manueller TestFlight-Workflow",
+          "url": "https://github.com/tennis-schiri/wer-muss-app/blob/main/.github/workflows/punktlandung-testflight.yml"
         }
       ],
       "origin": "official",
-      "updatedAt": "2026-12-21T12:14:11+01:00",
+      "updatedAt": "2026-12-21T11:19:38.407Z",
       "comments": []
     },
     {
