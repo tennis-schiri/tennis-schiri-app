@@ -1403,11 +1403,11 @@
       "workstream": "punktlandung",
       "priority": "medium",
       "scope": "Native iPhone-/Android-App mit Zeitmessung, Bestzeiten und möglichen Duellen. Offline-first, ohne Pflichtkonto und ohne Backend. Großzügige Touch-Ziele und DE/EN.",
-      "currentState": "Native Flutter-App 1.0 im JUXILO-Repository unter apps/punktlandung: iOS-Projekt, DE/EN, alle bestätigten Spielmodi, lokale Bestwerte und Entwicklungs-Testbanner. Codeanalyse, Unit-/Widget-Tests und unsignierter iOS-Gerätebuild am 21.12.2026 erfolgreich; kein TestFlight-Upload.",
-      "nextStep": "Apple Bundle-ID und App Store Connect registrieren, signierten Build/TestFlight einrichten und auf echten Geräten testen. Android später.",
-      "milestone": "iOS · erster unsignierter Build erfolgreich",
+      "currentState": "Native Flutter-App 1.0 im JUXILO-Repository unter apps/punktlandung: iOS-Projekt, DE/EN, alle bestätigten Spielmodi, lokale Bestwerte und Entwicklungs-Testbanner. Codeanalyse, Unit-/Widget-Tests und unsignierter iOS-Gerätebuild am 21.12.2026 erfolgreich; kein TestFlight-Upload. Apple Bundle-ID de.juxilo.punktlandung registriert, App Store Connect iOS 1.0 (Apple ID 6850179278), DE/EN Store-Texte und Kategorie Games/Casual gespeichert.",
+      "nextStep": "Signierten Build/Xcode Cloud und TestFlight einrichten und auf echten Geräten testen. Android später.",
+      "milestone": "iOS · Build erfolgreich, App bei Apple angelegt",
       "benefit": "Native iPhone-/Android-App mit Zeitmessung, Bestzeiten und möglichen Duellen.",
-      "openPoints": "Apple-Registrierung, Signierung, TestFlight, Gerätetests, hochauflösendes Original-Icon, Store-Metadaten/Screenshots, Datenschutz, Produktionswerbung und Werbefrei-Kauf; Android folgt.",
+      "openPoints": "Signierung, TestFlight, Gerätetests, hochauflösendes Original-Icon, Screenshots, Review-Kontakt, Datenschutz, Altersfreigabe, Produktionswerbung und Werbefrei-Kauf; Android folgt.",
       "doneWhen": "Funktion auf echten Zielgeräten geprüft und die für diesen Meilenstein vereinbarten Tests abgeschlossen.",
       "references": [
         {
@@ -1421,10 +1421,14 @@
         {
           "title": "iOS Build – erfolgreich",
           "url": "https://github.com/tennis-schiri/wer-muss-app/actions/runs/50758393537"
+        },
+        {
+          "title": "App Store Connect – Punktlandung!",
+          "url": "https://appstoreconnect.apple.com/apps/6850179278/distribution"
         }
       ],
       "origin": "official",
-      "updatedAt": "2026-12-21T09:19:00+01:00",
+      "updatedAt": "2026-12-21T12:14:11+01:00",
       "comments": []
     },
     {
