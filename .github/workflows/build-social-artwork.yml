@@ -1,0 +1,76 @@
+name: Social Media · Original-Branding Grafiken
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/build-social-artwork.yml"
+      - "tools/social-posts/render.py"
+      - "tools/social-posts/jan-2027-designs.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social-artwork-build
+  cancel-in-progress: false
+
+jobs:
+  artwork:
+    name: 7 Feed- und Story-Motive rendern
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: App repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Original-Logos aus Website-Repository
+        uses: actions/checkout@v4
+        with:
+          repository: tennis-schiri/tennis-schiri-website
+          path: website
+          persist-credentials: false
+      - name: Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pillow installieren
+        run: python -m pip install "Pillow>=11,<13"
+      - name: Gestaltete Post-Grafiken erzeugen
+        run: python tools/social-posts/render.py
+      - name: PNG-Dateien prüfen
+        run: |
+          python - <<'PY'
+          from PIL import Image
+          from pathlib import Path
+          files=list(Path("social-generated").glob("*.png"))
+          assert len(files)==14, f"Expected 14 PNG files, got {len(files)}"
+          for file in files:
+              with Image.open(file) as im:
+                  assert im.size in ((1080,1350),(1080,1920)), (file, im.size)
+                  assert im.mode=="RGB", (file, im.mode)
+          print("Verified",len(files),"PNG files")
+          PY
+      - name: Separate Medien-Branch aktualisieren
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/social-assets"
+          cp social-generated/*.png "$RUNNER_TEMP/social-assets/"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code origin "refs/heads/social-assets" >/dev/null 2>&1; then
+            git fetch origin social-assets
+            git switch -C social-assets FETCH_HEAD
+          else
+            git switch -C social-assets
+          fi
+          mkdir -p social-media
+          cp "$RUNNER_TEMP/social-assets/"*.png social-media/
+          git add social-media
+          if ! git diff --cached --quiet; then
+            git commit -m "Render branded Tennis-Schiri and TENNILO editorial social graphics"
+            git push origin HEAD:social-assets
+          fi
