@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "2026-12-28-ts-badsaarow-rueckblick",
+      "brand": "ts",
+      "eyebrow": "WINTER-LK-CUP · 27.12.2026",
+      "headline": "BAD SAAROW\nIM RÜCKBLICK",
+      "subhead": "Tennis, Matches und ein voller Turniertag.",
+      "metrics": [
+        [
+          "36",
+          "TEILNAHMEN"
+        ],
+        [
+          "29",
+          "GESP. MATCHES"
+        ]
+      ],
+      "footer": "Danke an alle Spielerinnen und Spieler!"
+    },
+    {
+      "id": "2026-12-30-ts-nk4-rueckblick",
+      "brand": "ts",
+      "eyebrow": "NTC 93 · 29.12.2026",
+      "headline": "NK4 TOUR\nSPECIAL",
+      "subhead": "Rückblick – Zahlen und Eindrücke folgen.",
+      "chips": [
+        "JUGEND & ERWACHSENE",
+        "NEUENHAGEN"
+      ],
+      "footer": "ENTWURF · Nicht automatisch veröffentlichen"
+    },
+    {
+      "id": "2027-01-13-ts-turnierwissen",
+      "brand": "ts",
+      "eyebrow": "EIN BLICK HINTER DIE KULISSEN",
+      "headline": "WARUM ÄNDERN\nSICH SPIELZEITEN?",
+      "subhead": "Auslosung, Platzbelegung und Absagen.",
+      "chips": [
+        "SPIELPLAN PRÜFEN",
+        "MAILS BEACHTEN",
+        "RECHTZEITIG DA SEIN"
+      ],
+      "footer": "Mehr Turnierwissen: tennis-schiri.de"
+    },
+    {
+      "id": "2027-01-16-tn-score-beta",
+      "brand": "tn",
+      "eyebrow": "TENNILO SCORE · PRAXIS",
+      "headline": "WAS MUSS\nSCORE KÖNNEN?",
+      "subhead": "Tennis zählen mit iPhone und Apple Watch.",
+      "chips": [
+        "BEDIENUNG",
+        "ZÄHLSICHERHEIT",
+        "FEEDBACK"
+      ],
+      "footer": "COMING SPRING 2027 · tennilo.de"
+    },
+    {
+      "id": "2027-01-29-ts-badsaarow-morgen",
+      "brand": "ts",
+      "eyebrow": "3. SUNBALL TENNIS WINTER-LK-CUP",
+      "headline": "MORGEN\nBAD SAAROW!",
+      "subhead": "30.01.2027 · Spielzeiten jetzt prüfen.",
+      "chips": [
+        "ANSETZUNG CHECKEN",
+        "HALLENSCHUHE EINPACKEN",
+        "PÜNKTLICH DA SEIN"
+      ],
+      "footer": "Infos und Meldestatus: tennis-schiri.de"
+    },
+    {
+      "id": "2027-01-30-tn-score-ausblick",
+      "brand": "tn",
+      "eyebrow": "ENTWICKLUNGSTAGEBUCH · TENNILO SCORE",
+      "headline": "WAS KOMMT\nALS NÄCHSTES?",
+      "subhead": "Die nächsten Schritte für unsere Zähl-App.",
+      "chips": [
+        "WATCH & IPHONE",
+        "OFFLINE ZÄHLEN",
+        "EINFACHES UNDO"
+      ],
+      "footer": "COMING SPRING 2027 · tennilo.de"
+    },
+    {
+      "id": "2027-01-31-ts-regelcheck13",
+      "brand": "ts",
+      "eyebrow": "REGELCHECK #13 · ITF-REGEL 24",
+      "headline": "BALL TRIFFT\nSPIELER?",
+      "subhead": "Und wenn du außerhalb des Feldes stehst?",
+      "chips": [
+        "BALL NOCH IM SPIEL",
+        "KÖRPERKONTAKT",
+        "PUNKTVERLUST?"
+      ],
+      "footer": "Die Auflösung steht in der Caption."
+    }
+  ]
+}
